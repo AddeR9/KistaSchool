@@ -57,7 +57,7 @@ import Öppethus from './markup/pages/skolstarten';
 import Laxhjalp from './markup/pages/laxhjalp';
 import skolansverksamheter from './markup/pages/skolans-verksameter';
 import Skolanskaraktar from './markup/pages/Skolans-Karaktar';
-import EventsContent2 from './markup/elements/events-content2';
+import EventsContent4 from './markup/elements/events-content4';
 import EventsContent3 from './markup/elements/events-content3';
 
 
@@ -85,7 +85,7 @@ function App() {
 						
 						{/* Events */}									
 						{ <Route path='/lasar2627' exact component={EventsContent3} /> }
-						<Route path='/lasar2526' exact component={EventsContent2} />
+						<Route path='/lasar2728' exact component={EventsContent4} />
 						{/* Events */}
 						<Route path='/nyheter' exact component={BlogDetails} />						
 
