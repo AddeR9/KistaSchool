@@ -47,7 +47,7 @@ class TotalPeople extends Component{
 										<div className="icon-box">
 											<h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><Count counter={266}/></h3>
 										</div>
-										<span className="cours-search-text">Meritvärdet 2024/2025</span>
+										<span className="cours-search-text">Meritvärdet 2025/2026</span>
 									</div>
 								</div>
 								<div className="col-md-4 col-sm-12 col-12">
